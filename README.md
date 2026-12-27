@@ -109,7 +109,3 @@ SMS to 0241234567 scheduled for 2026-12-28 09:00
 Email to ama@example.com scheduled for 2026-12-28 09:00
 SMS to 0201234567 scheduled for 2026-12-28 09:00
 ```
-
-## AI use
-
-I used ChatGPT to generate and explain parts of the code and to help prepare this README. I proceeded based on the lecturer's verbal class guidance that AI use was permitted.
